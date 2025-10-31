@@ -1,1 +1,10 @@
-.env # ignore environment vals files
+notes.txt
+
+# Ignore folder and its contents
+node_modules/
+
+# ignore the file that stores sensitive data
+.env
+
+# ignore all files that have the extension .log
+*.log
